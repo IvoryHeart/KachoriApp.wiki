@@ -1,4 +1,3 @@
-#Abstracted Classes
 Open Imgur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes.
 
 ##BaseActivity
