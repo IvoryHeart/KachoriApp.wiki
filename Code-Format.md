@@ -1,2 +1,1 @@
-#Code Format
 All code should follow the formatting found [here](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html). Failure to follow this format will result in any pull requests being rejected. 
