@@ -1,2 +1,1 @@
-#Logging
 Any logging done within the app should go through the LogUtil.java class. By default, logging is disabled on production builds, it can however be enabled in the settings. For this reason the LogUtil class exists so that log statements aren't being made on production builds. 
