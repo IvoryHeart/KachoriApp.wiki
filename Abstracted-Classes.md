@@ -1,6 +1,6 @@
 Open Imgur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes. All abstracted classes that deal with activities and fragments take care of calling ```Butterknife.inject(...)``` as well as ```Butterknife.destroy(...)``` where appropriate. 
 
-##BaseActivity
+##[BaseActivity](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/activities/BaseActivity.java)
 Base Activity is used as a base for all activities. It provides several helper methods for ease of use.
 ```java
 /**
@@ -45,7 +45,7 @@ Base Activity is used as a base for all activities. It provides several helper m
     }
 ```
 
-##BaseFragment
+##[BaseFragment](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/fragments/BaseFragment.java)
 All fragments must derive from this class. There are no important methods to note for this class, but contains several variables that are helpful in many scenarios.
 ```java
 // Application object that has access to the image loader, SQL object, and Shared Preferences
@@ -60,7 +60,7 @@ public ImgurTheme theme;
 
 These variables can also be found in BaseActivity.
 
-##BaseGridFragment
+##[BaseGridFragment](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/fragments/BaseGridFragment.java)
 All fragments that display images in a grid should derive from this class. It handles a lot of the boiler plate code of fetching pages of data from the api and displaying them. This class derives from BaseFragment, so anything from that can be used in this class as well. Important methods are
 
 ```java
@@ -91,7 +91,7 @@ All fragments that display images in a grid should derive from this class. It ha
 ```
 
 
-##ImgurBaseAdapter
+##[ImgurBaseAdapter](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/adapters/ImgurBaseAdapter.java)
 All adapters should derive from this class. It has several convenience methods such as ```addItem```, ```removeItem```, ```addItems```, and ```clear```. All methods that alter the items in the adapter automatically call ```notifyDataSetChanged()```. Important methods are 
 
 ```java
