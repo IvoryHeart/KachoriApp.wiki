@@ -3,4 +3,4 @@ Register your application with Imgur [here](http://imgur.com/account/settings/ap
 
 You may also want to provide an Api key for Fabric if you want to track crashes within the app, this is not needed however. If want to track crashes, register with [Fabric](https://fabric.io) to receive a key.
  
-Once you have received your Client ID and Client Secret key from Imgur, you can begin to build and compile the application. 
+Once you have received your Client ID and Client Secret key from Imgur, you can begin to [build](https://github.com/Kennyc1012/OpenImgur/wiki/Building) and compile the application. 
