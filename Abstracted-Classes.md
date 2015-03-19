@@ -1,4 +1,4 @@
-Open Imgur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes.
+Open Imgur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes. All abstracted classes that deal with activities and fragments take care of calling ```Butterknife.inject(...)``` as well as ```Butterknife.destroy(...)``` where appropriate. 
 
 ##BaseActivity
 Base Activity is used as a base for all activities. It provides several helper methods for ease of use.
@@ -45,8 +45,23 @@ Base Activity is used as a base for all activities. It provides several helper m
     }
 ```
 
+##BaseFragment
+All fragments must derive from this class. There are no important methods to note for this class, but contains several variables that are helpful in many scenarios.
+```java
+// Application object that has access to the image loader, SQL object, and Shared Preferences
+public OpenImgurApp app;
+
+// The currently logged in user. NULL if not logged in
+public ImgurUser user;
+
+// The current theme that is in use for the application
+public ImgurTheme theme;
+```
+
+These variables can also be found in BaseActivity.
+
 ##BaseGridFragment
-All fragments that display images in a grid should derive from this class. It handles a lot of the boiler plate code of fetching pages of data from the api and displaying them. Important methods are
+All fragments that display images in a grid should derive from this class. It handles a lot of the boiler plate code of fetching pages of data from the api and displaying them. This class derives from BaseFragment, so anything from that can be used in this class as well. Important methods are
 
 ```java
    // Called after onViewCreated to restore any saved variables. The base class handles all of the data
@@ -77,7 +92,7 @@ All fragments that display images in a grid should derive from this class. It ha
 
 
 ##ImgurBaseAdapter
-All adapters should derive from this class. It has several convenience methods such as addItem, removeItem, addItems, and clear. All methods that alter the items in the adapter automatically call notifyDataSetChanged. Important methods are 
+All adapters should derive from this class. It has several convenience methods such as ```addItem```, ```removeItem```, ```addItems```, and ```clear```. All methods that alter the items in the adapter automatically call ```notifyDataSetChanged()```. Important methods are 
 
 ```java
    // Returns the DisplayImageOptions used for displaying images in the adapter
