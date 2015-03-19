@@ -1,0 +1,1 @@
+Pull requests are welcomes and encourage. If submitting a pull request, make sure to submit against development or any feature branch that might be being worked on. Any requests made against master will be rejected. 
