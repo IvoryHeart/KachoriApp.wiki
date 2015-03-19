@@ -5,4 +5,5 @@ Welcome to the Open Imgur wiki!
  * [[Abstracted Classes]]
  * [[Code Format]]
  * [[Logging]]
+ * [[Pull Requests]]
  * [Changelog](https://github.com/Kennyc1012/OpenImgur/blob/master/CHANGELOG.MD)
