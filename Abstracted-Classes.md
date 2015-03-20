@@ -109,3 +109,16 @@ All adapters should derive from this class. It has several convenience methods s
    // needed methods for Butterknife injections 
    public abstract static class ImgurViewHolder
 ```
+
+##[ImgurBaseObject](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/classes/ImgurBaseObject.java)
+Any object used to represent some form of data from Imgur (photos, albums, messages, etc...) must derive from this class. The class contains variables that are common across different data from Imgur (id, votes, link, etc...). The class also implements [Parcelable](http://developer.android.com/reference/android/os/Parcelable.html) so an object can be passed easily between activities throughout the app. Any class extending it should override its ```writeToParcel``` method and have a default constructor which takes in a ```Parcel```. Important methods are
+```java
+// Returns the unique ID for the object
+public String getId()
+
+// Returns the account associated with the object. NULL if no account is found
+public String getAccount()
+
+// Returns the delete hash associated with the object
+public String getDeleteHash()
+```
