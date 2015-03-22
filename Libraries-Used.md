@@ -15,6 +15,7 @@
 - [SnackBar](https://github.com/Kennyc1012/SnackBar)
 - [TextDrawable](https://github.com/amulyakhare/TextDrawable)
 - [Universal Image Loader](https://github.com/nostra13/Android-Universal-Image-Loader)
+- [Collections-generic 4.01](http://commons.apache.org/proper/commons-collections/index.html)
 
 
 
