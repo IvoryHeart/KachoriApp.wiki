@@ -8,6 +8,7 @@
 - [Butter Knife](http://jakewharton.github.io/butterknife/)
 - [ByakuGallery](https://github.com/diegocarloslima/ByakuGallery)
 - [EventBus](https://github.com/greenrobot/EventBus)
+- [FloatingActionButton](https://github.com/Clans/FloatingActionButton)
 - [material-dialogs](https://github.com/afollestad/material-dialogs)
 - [OkHttp](http://square.github.io/okhttp/)
 - [PagerSlidingTabStrip](https://github.com/jpardogo/PagerSlidingTabStrip)
