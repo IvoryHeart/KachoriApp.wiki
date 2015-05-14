@@ -1,6 +1,6 @@
-Once you have received your Api keys detailed [here](https://github.com/Kennyc1012/OpenImgur/wiki/Api-Keys) you can start to build Open Imgur.
+Once you have received your Api keys detailed [here](https://github.com/Kennyc1012/OpenImgur/wiki/Api-Keys) you can start to build Opengur.
 
-[Android Studio](http://tools.android.com/overview) is used for Open Imgur, Eclipse or other IDEs are not supported and there are no plans to support them. To import Open Imgur into Android Studio, first clone the repository to your local computer. Select import project from the Quick Start screen. If it prompts you to use the gradle wrapper for the project, select OK.
+[Android Studio](http://tools.android.com/overview) is used for Opengur, Eclipse or other IDEs are not supported and there are no plans to support them. To import Opengur into Android Studio, first clone the repository to your local computer. Select import project from the Quick Start screen. If it prompts you to use the gradle wrapper for the project, select OK.
 
 Once the project is imported and setup correctly, you will need configure the project to use your Api keys. You can either create a gradle.properties file in the root directory and store the keys there
 
