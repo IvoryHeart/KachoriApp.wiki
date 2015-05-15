@@ -1,4 +1,4 @@
-Open Imgur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes. All abstracted classes that deal with activities and fragments take care of calling ```Butterknife.inject(...)``` as well as ```Butterknife.destroy(...)``` where appropriate. 
+Opengur uses several different abstract classes for Activities, Fragments, Adapters, and Imgur Objects. If creating one of the following items, they should derive from their base classes. All abstracted classes that deal with activities and fragments take care of calling ```Butterknife.inject(...)``` as well as ```Butterknife.destroy(...)``` where appropriate. 
 
 ##[BaseActivity](https://github.com/Kennyc1012/OpenImgur/blob/master/src/main/java/com/kenny/openimgur/activities/BaseActivity.java)
 Base Activity is used as a base for all activities. It provides several helper methods for ease of use.
