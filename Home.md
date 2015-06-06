@@ -5,6 +5,6 @@ Welcome to the Open Imgur wiki!
  * [[3. Abstracted Classes]]
  * [[4. Code Format]]
  * [[5. Logging]]
- * [[6. Libraries Used ]]
- * [[7. Pull Requests]]
+ * [[6. Pull Requests]]
+ * [[7. Libraries Used ]]
  * [Changelog](https://github.com/Kennyc1012/OpenImgur/blob/master/CHANGELOG.MD)
