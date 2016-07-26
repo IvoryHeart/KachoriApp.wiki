@@ -3,7 +3,7 @@
 PayUbiz makes it easy to accept payments in your app or website. 
 Hop on board quickly by using a range of our developer friendly APIs, SDKs and third party plugins.
 
-##<p align="center">[Get Started](http://github.com/payu-india/get-started)</p>
+<p align="center">##[Get Started](http://github.com/payu-india/get-started)</p>
 
 - [Web Integration](http://web-integration)
 - [App Integration]()
